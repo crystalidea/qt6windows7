@@ -2,6 +2,8 @@
 
 Each top-level folder here mirrors one Qt repository: apply a patch set by copying the contents of that folder over your checkout of the same name, replacing the existing files. `qtbase` is the backport proper and is always needed; `qtmultimedia` and `qtwebengine` are only needed if you build those modules. Every module is covered in its own section below.
 
+The same as one patch for the whole Qt source tree: `perl make_patch.pl <unpatched Qt source tree>` makes `qt6windows7.patch`, to be applied from the root of the tree with `patch -p1`.
+
 The most recent supported version is **6.8.6** however many older versions are supported as well.
 
 The backport approach includes important fallbacks to the default Qt 6 behavior when running on newer versions of Windows.

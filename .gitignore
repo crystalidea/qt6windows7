@@ -3,3 +3,6 @@
 
 # Its staging folder, left behind if a run is interrupted
 _win7_archive_staging/
+
+# Made by make_patch.pl
+qt6windows7.patch
