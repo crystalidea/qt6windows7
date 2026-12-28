@@ -78,6 +78,7 @@ private:
     bool processRingbuffer() noexcept QT_MM_NONBLOCKING;
     bool processCallback() noexcept QT_MM_NONBLOCKING;
     void handleAudioClientError();
+    void joinWorkerThread();
 
     // Windows 7 backport: base IAudioClient, see createAudioClient() in qwindowsaudioutils.cpp.
     ComPtr<IAudioClient> m_audioClient;
